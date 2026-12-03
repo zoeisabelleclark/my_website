@@ -5,6 +5,7 @@ import { Stack } from "../components/ui/Stack";
 import { Heading } from "../components/ui/Heading";
 import { Badge } from "../components/ui/Badge";
 import { TextLink } from "../components/ui/TextLink";
+import { Button } from "../components/ui/Button";
 
 export default function ContactPage() {
     const links = [
@@ -19,16 +20,6 @@ export default function ContactPage() {
             description: "Code, experiments, and front-end work.",
         },
         {
-            label: "YouTube",
-            href: "https://www.youtube.com/@zoeisabelleclark",
-            description: "Talks, walkthroughs, and visual explorations, generally focusing on philosophical concepts.",
-        },
-        {
-            label: "Instagram",
-            href: "https://www.instagram.com/zoeisabelleclark/",
-            description: "Travels and day-to-day life",
-        },
-        {
             label: "LinkedIn",
             href: "https://www.linkedin.com/in/zoeclark014/",
             description: "More strictly professional content - generally reposts from things shared elsewhere!",
@@ -40,12 +31,26 @@ export default function ContactPage() {
             <Section narrow>
                 <Stack space="lg">
                     <Badge variant="accent">Contact</Badge>
-                    <Heading as="h1" size="lg" offset>
-                        Links & presence
+
+                    <Heading as="h1" size="xl" offset>
+                        Let's work together.
                     </Heading>
-                    <p className="max-w-xl text-text-secondary">
-                        A small collection of places where I publish, build, and share work. I'm fairly active on all of these platforms and will respond to comments and messages so do feel free to get in touch!
+
+                    <p className="max-w-xl text-lg text-text-secondary">
+                        I'm available for independent research commissions,
+                        commissioned writing, technical projects and
+                        interdisciplinary collaborations.
                     </p>
+
+                    <p className="max-w-xl text-text-secondary">
+                        If you have a project in mind, I'd love to hear
+                        about your organisation, the problem you're
+                        exploring and what you're hoping to achieve.
+                    </p>
+
+                    <Button href="https://www.linkedin.com/in/zoeclark014/">
+                        Discuss a project
+                    </Button>
                 </Stack>
             </Section>
 
