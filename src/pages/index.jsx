@@ -27,7 +27,7 @@ const featuredWork = [
         linkLabel: "Explore research",
     },
     projects.find((item) => item.id === "central-asian-atlas"),
-    writing.find((item) => item.id === "ancient-greek"),
+    writing.find((item) => item.id === "road-to-osh"),
 ].filter(Boolean);
 
 export default function HomePage() {
@@ -219,7 +219,7 @@ export default function HomePage() {
                                     More about me
                                 </TextLink>
 
-                                <TextLink href="/experience/">
+                                <TextLink href="https://www.linkedin.com/in/zoeclark014/">
                                     Professional experience
                                 </TextLink>
                             </div>

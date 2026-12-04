@@ -69,7 +69,6 @@ export function SiteFrame({ children }) {
                         aria-label="Footer navigation"
                         className="flex flex-wrap gap-4 text-sm text-text-secondary"
                     >
-                        <Link to="/experience/">Experience</Link>
                         <Link to="/contact/">Contact</Link>
                         <a href="https://substack.com/@zoeisabelleclark">
                             Substack
