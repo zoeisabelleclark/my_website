@@ -9,7 +9,7 @@ import { Button } from "./Button";
 import { TextLink } from "./TextLink";
 import { ContactCTA } from "./ContactCTA";
 
-export function ResearchArticle({ article, children }) {
+export function ResearchArticle({ article, children, showPdf = true, }) {
     return (
         <SiteFrame>
             <Section narrow>
@@ -31,6 +31,12 @@ export function ResearchArticle({ article, children }) {
                         {article.title}
                     </Heading>
 
+                    {article.subtitle && (
+                        <p className="font-display text-lg leading-relaxed text-text-secondary">
+                            {article.subtitle}
+                        </p>
+                    )}
+
                     <p className="text-lg text-text-secondary">
                         {article.description}
                     </p>
@@ -41,9 +47,23 @@ export function ResearchArticle({ article, children }) {
                     </p>
 
                     {article.pdf && (
-                        <Button href={article.pdf} download>
-                            Download full report (PDF)
-                        </Button>
+                        <div className="flex flex-wrap gap-3">
+                            <Button
+                                href={article.pdf}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                            >
+                                Read PDF
+                            </Button>
+
+                            <Button
+                                href={article.pdf}
+                                variant="secondary"
+                                download
+                            >
+                                Download PDF
+                            </Button>
+                        </div>
                     )}
                 </Stack>
             </Section>

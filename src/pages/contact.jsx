@@ -22,7 +22,7 @@ export default function ContactPage() {
         {
             label: "LinkedIn",
             href: "https://www.linkedin.com/in/zoeclark014/",
-            description: "More strictly professional content - generally reposts from things shared elsewhere!",
+            description: "More professional content - generally reposts from things shared elsewhere!",
         },
     ];
 
@@ -48,9 +48,15 @@ export default function ContactPage() {
                         exploring and what you're hoping to achieve.
                     </p>
 
-                    <Button href="https://www.linkedin.com/in/zoeclark014/">
-                        Discuss a project
-                    </Button>
+                    <div className="flex flex-col items-start gap-4">
+                        <Button href="mailto:contact@zoeisabelleclark.com">
+                            contact@zoeisabelleclark.com
+                        </Button>
+
+                        <TextLink href="https://www.linkedin.com/in/zoeclark014/">
+                            Alternatively, connect on LinkedIn
+                        </TextLink>
+                    </div>
                 </Stack>
             </Section>
 

@@ -1,14 +1,14 @@
 
 export const writing = [
     {
-        id: "ancient-greek",
-        title: "Ancient Greek, logic, computer science and Russian are all the same thing",
-        category: "Language & technology",
+        id: "view-from-somewhere",
+        title: "The view from somewhere",
+        category: "Philosophy & technology",
         type: "Essay",
         description:
             "Exploring the surprising structural connections between natural languages, formal logic and programming.",
-        tags: ["Linguistics", "Philosophy", "Computing"],
-        href: "https://zoeisabelleclark.substack.com/p/ancient-greek-logic-computer-science?r=39w893&utm_campaign=post&utm_medium=web",
+        tags: ["Technology", "Philosophy", "Culture"],
+        href: "https://substack.com/@zoeisabelleclark/p-216326582",
         linkLabel: "Find on Substack",
     },
     {
@@ -19,18 +19,40 @@ export const writing = [
         description:
             "Exploring what happens when people become disconnected from their cultural heritage, through a concept drawn from Central Asian literature.",
         tags: ["Central Asia", "Culture", "Identity"],
-        href: "https://zoeisabelleclark.substack.com/p/mankurtism-the-kyrgyz-word-for-our?r=39w893&utm_campaign=post&utm_medium=web",
+        href: "https://substack.com/@zoeisabelleclark/p-223603162",
         linkLabel: "Find on Substack",
     },
     {
         id: "road-to-osh",
         title: "The long road to Osh",
-        category: "Travel & society",
-        type: "Travel writing",
+        category: "Infrastructure & travel",
+        type: "Essay",
         description:
-            "Reflections and encounters from a journey through Kyrgyzstan.",
-        tags: ["Travel", "Kyrgyzstan"],
-        href: "https://substack.com/@zoeisabelleclark/note/p-214906191?utm_source=notes-share-action&r=39w893",
+            "Reflections on Chinese funded infrastructure in Kyrgyzstan through the medium of travel writing.",
+        tags: ["Infrastructure", "Travel", "Central Asia"],
+        href: "https://substack.com/@zoeisabelleclark/p-214906191",
         linkLabel: "Find on Substack",
     },
+    {
+        id: "dismembered-legs",
+        title: "Raw food diets, dismembered legs, and cyborgs",
+        category: "Philosophy & technology",
+        type: "Essay",
+        description:
+            "Following the consequences of us offloading mental tasks to technology",
+        tags: ["Philosophy", "Technology"],
+        href: "https://substack.com/@zoeisabelleclark/p-196751831",
+        linkLabel: "Find on Substack",
+    },
+    {
+        id: "ancient-greek",
+        title: "Ancient Greek, logic, computer science and Russian are all the same thing",
+        category: "Language & technology",
+        type: "Essay",
+        description:
+            "Exploring the surprising structural connections between natural languages, formal logic and programming.",
+        tags: ["Linguistics", "Philosophy", "Computing"],
+        href: "https://substack.com/@zoeisabelleclark/p-224304832",
+        linkLabel: "Find on Substack",
+    }
 ];

@@ -35,20 +35,32 @@ export const research = [
         id: "technology-and-care",
         title: "The role of technology in care",
         category: "Society",
-        type: "Commissioned research and writing",
+        type: "Commissioned research",
         description:
             "Research and writing commissioned by the Fifth Wave Institute, exploring the relationship between technology and care.",
         tags: ["Technology", "Society", "Care"],
         href: "https://open.substack.com/pub/fifthwave/p/can-tech-truly-work-for-care?r=39w893&utm_campaign=post&utm_medium=web",
     },
+
     {
         id: "cosmopsychism",
         title: "Existing as a mode of universal consciousness",
+        subtitle:
+            "How Cosmopsychism Can Avoid the Decombination Problem Using a Spinozist Mode/Substance Metaphysics",
         category: "Philosophy",
         type: "Academic research",
+        date: "2022",
         description:
-            "How cosmopsychism can avoid the decombination problem using a Spinozist mode/substance metaphysics.",
-        tags: ["Metaphysics", "Consciousness", "Spinoza"],
-        status: "Dissertation extract to be added",
+            "An investigation into the metaphysical nature of consciousness, proposing a Spinozist alternative to the part/whole relationship assumed in contemporary cosmopsychism.",
+        tags: [
+            "Metaphysics",
+            "Consciousness",
+            "Spinoza",
+            "Formal logic",
+        ],
+        href: "/research/cosmopsychism/",
+        pdf: "/reports/cosmopsychism_sample.pdf",
+        linkLabel: "Explore research",
     },
+
 ];

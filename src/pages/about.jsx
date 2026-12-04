@@ -37,7 +37,7 @@ export default function AboutPage() {
                                 and identity, philosophy and mathematics.
                             </p>
 
-                            <TextLink href="/experience/">
+                            <TextLink href="https://www.linkedin.com/in/zoeclark014/">
                                 View my professional experience
                             </TextLink>
                         </Stack>
